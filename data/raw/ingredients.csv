@@ -1,0 +1,21 @@
+ingredient_id,ingredient_name,unit,unit_cost,shelf_life_days,supplier
+I01,Patty sapi 120 g,pcs,7600,4,CV Riau Prima Daging
+I02,Patty wagyu 150 g,pcs,52000,5,PT Wagyu Nusantara Import
+I03,Patty Black Angus 150 g,pcs,41000,5,PT Wagyu Nusantara Import
+I04,Roti burger brioche,pcs,3200,3,Roti Sumatra Bakery
+I05,Selada romaine,gram,60,3,Kebun Sayur Karo
+I06,Tomat,gram,25,5,Kebun Sayur Karo
+I07,Keju cheddar slice,slice,1800,30,PT Dairy Indah
+I08,Keju impor (brie/gruyere),slice,9800,14,PT Euro Fromage Indo
+I09,Sayap ayam,pcs,1900,3,PT Unggas Sejahtera
+I10,Kentang beku,gram,30,90,PT Frozen Food Sentosa
+I11,Fillet paha ayam,pcs,7400,3,PT Unggas Sejahtera
+I12,Daging sirloin,gram,230,5,CV Riau Prima Daging
+I13,Daging ribeye,gram,340,5,CV Riau Prima Daging
+I14,Susu segar,ml,18,5,PT Dairy Indah
+I15,Es krim vanila,gram,46,60,PT Dairy Indah
+I16,Biji kopi,gram,310,45,Kopi Mandailing Roastery
+I17,Minyak goreng,ml,16,180,PT Sawit Jaya
+I18,Bawang bombay,gram,30,14,Kebun Sayur Karo
+I19,Jamur champignon,gram,85,4,Kebun Sayur Karo
+I20,Tepung bumbu,gram,28,120,PT Frozen Food Sentosa

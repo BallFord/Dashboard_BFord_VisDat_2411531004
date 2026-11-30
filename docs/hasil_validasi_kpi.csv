@@ -1,0 +1,51 @@
+skenario,kpi,dashboard,manual_sql,selisih
+S1 Semua data,revenue,4516229600.0,4516229600.0,0.0
+S1 Semua data,revenue_per_day,129035131.4286,129035131.4286,0.0
+S1 Semua data,orders,29099.0,29099.0,0.0
+S1 Semua data,avg_prep,11.2107,11.2107,0.0
+S1 Semua data,delayed_pct,9.1446,9.1446,0.0
+S1 Semua data,occupancy_pct,25.0418,25.0418,0.0
+S1 Semua data,gross_margin_pct,55.069,55.069,0.0
+S1 Semua data,waste_pct,3.3064,3.3064,0.0
+S1 Semua data,ontime_delivery_pct,70.7902,70.7902,0.0
+S1 Semua data,delivery_rating,3.7297,3.7297,0.0
+S2 Cabang Pekanbaru Mall,revenue,1121102400.0,1121102400.0,0.0
+S2 Cabang Pekanbaru Mall,revenue_per_day,32031497.1429,32031497.1429,0.0
+S2 Cabang Pekanbaru Mall,orders,6665.0,6665.0,0.0
+S2 Cabang Pekanbaru Mall,avg_prep,11.3712,11.3712,0.0
+S2 Cabang Pekanbaru Mall,delayed_pct,9.4824,9.4824,0.0
+S2 Cabang Pekanbaru Mall,occupancy_pct,29.4021,29.4021,0.0
+S2 Cabang Pekanbaru Mall,gross_margin_pct,53.6046,53.6046,0.0
+S2 Cabang Pekanbaru Mall,waste_pct,3.1941,3.1941,0.0
+S2 Cabang Pekanbaru Mall,ontime_delivery_pct,64.2117,64.2117,0.0
+S2 Cabang Pekanbaru Mall,delivery_rating,3.56,3.56,0.0
+S3 Periode 20 Okt-2 Nov,revenue,1893324800.0,1893324800.0,0.0
+S3 Periode 20 Okt-2 Nov,revenue_per_day,135237485.7143,135237485.7143,0.0
+S3 Periode 20 Okt-2 Nov,orders,12217.0,12217.0,0.0
+S3 Periode 20 Okt-2 Nov,avg_prep,11.3349,11.3349,0.0
+S3 Periode 20 Okt-2 Nov,delayed_pct,9.8551,9.8551,0.0
+S3 Periode 20 Okt-2 Nov,occupancy_pct,25.6504,25.6504,0.0
+S3 Periode 20 Okt-2 Nov,gross_margin_pct,55.1247,55.1247,0.0
+S3 Periode 20 Okt-2 Nov,waste_pct,3.297,3.297,0.0
+S3 Periode 20 Okt-2 Nov,ontime_delivery_pct,69.5594,69.5594,0.0
+S3 Periode 20 Okt-2 Nov,delivery_rating,3.712,3.712,0.0
+S4 Kanal online saja,revenue,2312260000.0,2312260000.0,0.0
+S4 Kanal online saja,revenue_per_day,66064571.4286,66064571.4286,0.0
+S4 Kanal online saja,orders,13918.0,13918.0,0.0
+S4 Kanal online saja,avg_prep,12.0268,12.0268,0.0
+S4 Kanal online saja,delayed_pct,11.8767,11.8767,0.0
+S4 Kanal online saja,occupancy_pct,0.0,0.0,0.0
+S4 Kanal online saja,gross_margin_pct,55.3799,55.3799,0.0
+S4 Kanal online saja,waste_pct,3.3064,3.3064,0.0
+S4 Kanal online saja,ontime_delivery_pct,70.7902,70.7902,0.0
+S4 Kanal online saja,delivery_rating,3.7297,3.7297,0.0
+"S5 Kategori Burger, Medan",revenue,968515000.0,968515000.0,0.0
+"S5 Kategori Burger, Medan",revenue_per_day,27671857.1429,27671857.1429,0.0
+"S5 Kategori Burger, Medan",orders,9727.0,9727.0,0.0
+"S5 Kategori Burger, Medan",avg_prep,11.8664,11.8664,0.0
+"S5 Kategori Burger, Medan",delayed_pct,14.2387,14.2387,0.0
+"S5 Kategori Burger, Medan",occupancy_pct,18.8158,18.8158,0.0
+"S5 Kategori Burger, Medan",gross_margin_pct,49.9807,49.9807,0.0
+"S5 Kategori Burger, Medan",waste_pct,3.4038,3.4038,0.0
+"S5 Kategori Burger, Medan",ontime_delivery_pct,69.3151,69.3151,0.0
+"S5 Kategori Burger, Medan",delivery_rating,3.7186,3.7186,0.0

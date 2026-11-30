@@ -1,0 +1,28 @@
+elemen,teks,latar,rasio,lulus_AA_4.5
+text di card,#111827,#FFFFFF,17.74,True
+text di canvas,#111827,#F6F7F6,16.52,True
+text di hero,#111827,#E6F4E8,15.6,True
+muted di card,#4B5563,#FFFFFF,7.56,True
+muted di canvas,#4B5563,#F6F7F6,7.04,True
+muted di hero,#4B5563,#E6F4E8,6.65,True
+primary di card,#177638,#FFFFFF,5.7,True
+primary di hero,#177638,#E6F4E8,5.01,True
+primary di canvas,#177638,#F6F7F6,5.31,True
+warning di card,#B45309,#FFFFFF,5.02,True
+danger di card,#C62828,#FFFFFF,5.62,True
+secondary di card,#2F6FDE,#FFFFFF,4.72,True
+card di ink,#FFFFFF,#101512,18.45,True
+lime di ink,#5BE37D,#101512,11.18,True
+lime di ink_2,#5BE37D,#1B221D,9.84,True
+card di primary,#FFFFFF,#177638,5.7,True
+ink di lime,#101512,#5BE37D,11.18,True
+status tercapai,#166B34,#E6F4E8,5.8,True
+status belum,#B42318,#FDECEC,5.76,True
+tag peringatan,#92400E,#FEF3E2,6.46,True
+label lime di kartu gelap,#5BE37D,#1F3A27,7.52,True
+teks sekunder di kartu gelap,#B9C4BC,#101512,10.27,True
+navigasi sidebar,#C9D3CC,#101512,12.01,True
+judul seksi sidebar,#8C9A90,#101512,6.27,True
+teks bacaan,#111827,#F3F6F4,16.3,True
+tombol utama,#FFFFFF,#101512,18.45,True
+tag netral,#374151,#F1F3F2,9.25,True

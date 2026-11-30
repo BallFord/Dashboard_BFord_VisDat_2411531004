@@ -1,0 +1,6 @@
+branch_id,branch_name,city,branch_type,latitude,longitude,open_hour,close_hour,n_tables,monthly_rent,delivery_radius_km,opened
+PKU-MAL,BFord Pekanbaru Sudirman Mall,Pekanbaru,Mal,0.5071,101.4478,10,22,22,95000000,6.0,2023-03-11
+PKU-PNM,BFord Pekanbaru Panam Campus,Pekanbaru,Dekat kampus,0.4669,101.379,10,22,18,48000000,5.0,2024-08-17
+MDN-CBD,BFord Medan Center Office,Medan,Kawasan kantor,"3,5862",98.675,9,21,16,72000000,5.5,2022-11-05
+MDN-RRD,BFord Medan Ringroad Drive-Thru,Medan,Jalan raya + drive-thru,3.5592,98.6236,7,23,10,60000000,6.0,2025-02-14
+BTM-HBR,BFord Batam Harbour,Batam,Dekat pelabuhan,1.1497,103.9942,9,22,14,70000000,5.0,2025-07-01

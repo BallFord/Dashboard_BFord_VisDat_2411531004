@@ -1,0 +1,15 @@
+id,skenario,langkah,hasil_diharapkan,hasil_aktual,status
+T-01,Aplikasi termuat tanpa error,Buka halaman Ringkasan,Tidak ada exception; 8 kartu KPI tampil,"exception=0, KPI rev=129,0",Lulus
+T-02,Filter periode,Ubah periode ke 20-26 Okt,KPI pendapatan/hari berubah,"129,0 jt -> 127,5 jt",Lulus
+T-03,Filter cabang,Pilih hanya Medan Office,KPI berubah dan tabel cabang hanya 1 baris,"129,0 jt -> 23,0 jt; tombol drill = 1",Lulus
+T-04,Filter kategori menu,Pilih hanya kategori Kopi,Margin kotor naik (kopi bermargin tinggi),"margin kotor = 68,2%",Lulus
+T-05,Filter kanal,Pilih Kasir dan QR Meja saja,KPI delivery menjadi 0 karena tidak ada delivery,"antar tepat waktu = 0,0%",Lulus
+T-06,Peringatan margin rendah,Buka Ringkasan dengan semua data,Muncul Low Margin Alert berisi 3 burger premium,alert tampil,Lulus
+T-07,Insight mengikuti filter,Pilih kategori Kopi + Dessert,Low Margin Alert hilang,alert hilang,Lulus
+T-08,Tampilan awal semua data,Buka dashboard tanpa memilih apa pun; pilih satu cabang lalu kosongkan lagi,"Placeholder 'Semua cabang/kategori/kanal'; KPI sama dengan seluruh data, tidak kosong","pilihan awal kosong=True; KPI = 129,0 jt",Lulus
+T-09,Tombol Reset,"Pilih 7 hari + kategori Kopi, lalu klik Reset","Semua filter kembali, KPI kembali ke nilai awal","KPI = 129,0 jt, periode = Semua data",Lulus
+T-10,Drill-down ke Detail Cabang,Klik tombol 'Batam Harbour →' di tabel cabang,Pindah ke halaman Detail Cabang dengan Batam Harbour terpilih,selectbox detail = BTM-HBR,Lulus
+T-11,Navigasi semua halaman,Buka 7 halaman lain lewat navigasi,Semua halaman termuat tanpa exception,"penjualan.py:0, dapur.py:0, meja.py:0, inventaris.py:0, profit.py:0, delivery.py:0, detail_cabang.py:0",Lulus
+T-12,Kontrol peta,Ganti cabang peta ke Medan Office,Peta dirender ulang tanpa error,exception=0,Lulus
+T-13,Tombol unduh CSV,Cari tombol aksi utama di header,Tombol 'Unduh data (CSV)' tersedia,1 tombol unduh,Lulus
+T-14,Rentang cepat periode,"Klik 7 hari, 14 hari, 30 hari, lalu Semua data",Tanggal berubah ke 7/14/30 hari terakhir (berakhir 9/11) lalu kembali ke 6/10-9/11,"7 hari: 7 hari, 14 hari: 14 hari, 30 hari: 30 hari; semua data: 06/10-09/11",Lulus

@@ -1,0 +1,27 @@
+langkah,tabel,masalah,jumlah_ditemukan,teknik,alasan,sisa_masalah,baris_setelah
+1,orders,Baris duplikat persis,177,drop_duplicates(),Pesanan tercatat dua kali saat sinkronisasi POS; menghitung ganda pendapatan,0,29485
+2,orders,"Format tanggal campur (dd/mm/yyyy, 'Oct 06 2026')",8212,Parsing bertahap dengan tiga format eksplisit,Format eksplisit mencegah tertukarnya hari dan bulan,0,29485
+3,orders,Kode cabang huruf kecil/berspasi,882,strip() + upper(),Kode cabang adalah kunci relasi ke tabel branches,0,29485
+4,orders,"Label kanal tidak konsisten (gofood, Grab Food, ...)",1871,Kamus pemetaan ke 7 label baku,Label beda ejaan akan terbaca sebagai kanal berbeda pada grafik,0,29485
+5,orders,Outlier waktu persiapan > 120 menit (tiket dapur tidak ditutup),73,Dijadikan NaN lalu ikut diimputasi,Nilai 4-10 jam tidak mungkin untuk burger; berasal dari tiket yang lupa ditutup,0,29485
+6,orders,Nilai kosong prep_minutes (termasuk hasil outlier),367,Imputasi median per cabang x jenis layanan + kolom penanda prep_imputed,Median tahan outlier; penanda menjaga transparansi,0,29485
+7,orders,Nilai kosong delivery_minutes,232,Imputasi median per zona (cadangan: per cabang),Waktu antar sangat bergantung pada jarak zona,0,29485
+8,orders,Jarak antar bernilai negatif,12,Nilai absolut,Tanda minus berasal dari salah input; besarnya sesuai zona,0,29485
+9,order_items,Baris duplikat persis,220,drop_duplicates(),Item ganda menggandakan penjualan menu,0,73209
+10,order_items,Tipe salah: harga berupa teks 'Rp45.000',2196,Ekstrak digit lalu ubah ke float,Kolom harga harus numerik untuk dijumlahkan,0,73209
+11,order_items,Kode menu huruf kecil,732,upper(),Kunci relasi ke menu_cost,0,73209
+12,order_items,"Outlier qty (0 atau 25-99, salah ketik)",87,Rekonstruksi qty = line_total / (harga x (1 - diskon)),line_total dari POS konsisten sehingga qty asli bisa dipulihkan tanpa menghapus penjualan,0,73209
+13,order_items,Item tanpa pesanan induk (yatim),0,Hapus,Integritas referensial,0,73209
+14,menu_cost,"Tipe salah: food_cost bergaya '15.500,00'",5,Konversi format Indonesia ke float,Perhitungan margin butuh angka,0,31
+15,menu_cost,"Label kategori tidak konsisten (burger, STEAK)",3,Pemetaan ke 7 kategori baku,Filter kategori menu harus tepat,0,31
+16,inventory,Format tanggal campur (dd-mm-yyyy),875,Parsing dua format eksplisit,Penggabungan dengan pesanan berdasarkan tanggal,0,3500
+17,inventory,waste_qty negatif,13,Nilai absolut,Waste tidak mungkin negatif; tanda minus salah input,0,3500
+18,inventory,Nilai kosong closing_qty,52,Hitung ulang: awal + terima - pakai - waste,"Persamaan neraca stok berlaku, jadi nilai bisa dipulihkan tanpa menebak",0,3500
+19,feedback,Ulasan duplikat,60,drop_duplicates(),Satu pesanan satu ulasan,0,7012
+20,feedback,Tipe salah: rating '5 bintang',40,Ekstrak angka,Rating dipakai sebagai angka ordinal 1-5,0,7012
+21,feedback,"Rating di luar skala 1-5 (0, 6, 7)",25,Hapus baris,Skala aplikasi 1-5; nilai lain tidak bisa ditafsirkan,0,6987
+22,feedback,Komentar kosong,277,Isi '(tanpa komentar)',Kategori ulasan tetap tersedia sehingga baris dipertahankan,0,6987
+23,staff,Label peran tidak konsisten,4,Pemetaan ke label baku,Agregasi biaya per peran,0,94
+24,staff,Upah per jam kosong,5,Imputasi median per peran,Upah ditetapkan per peran,0,94
+25,branches,Tipe salah: lintang memakai koma desimal,1,Ganti koma dengan titik lalu float,Koordinat harus numerik untuk peta,0,5
+26,orders,Validasi silang net_amount vs jumlah line_total item (pesanan tidak batal),0,Pemeriksaan saja; tidak ada perubahan bila selisih 0,Memastikan pembersihan item tidak menggeser pendapatan,0,29485

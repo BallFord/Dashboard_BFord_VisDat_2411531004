@@ -1,0 +1,36 @@
+jenis,objek,n,rata_detik,maks_detik,catatan
+server,muat 11 CSV bersih,1,0.35,0.35,"29,485 pesanan, 73,209 item"
+server,filter+KPI+insight,5,0.71,0.77,"semua data, tanpa cache"
+server,13 grafik utama,5,0.93,1.04,"semua data, tanpa cache"
+browser (3 kali),dapur,3,1.92,2.07,"1440x900, Chromium headless"
+browser (3 kali),delivery,3,1.79,2.0,"1440x900, Chromium headless"
+browser (3 kali),detail_cabang,3,1.18,1.22,"1440x900, Chromium headless"
+browser (3 kali),inventaris,3,1.12,1.17,"1440x900, Chromium headless"
+browser (3 kali),meja,3,1.5,1.52,"1440x900, Chromium headless"
+browser (3 kali),penjualan,3,1.79,1.85,"1440x900, Chromium headless"
+browser (3 kali),profit,3,1.61,1.75,"1440x900, Chromium headless"
+browser (3 kali),ringkasan,3,2.5,2.63,"1440x900, Chromium headless"
+browser,ringkasan,1,2.63,,kunjungan pertama (cache dingin)
+browser,penjualan,1,1.84,,kunjungan pertama (cache dingin)
+browser,dapur,1,1.72,,kunjungan pertama (cache dingin)
+browser,meja,1,1.5,,kunjungan pertama (cache dingin)
+browser,inventaris,1,1.09,,kunjungan pertama (cache dingin)
+browser,profit,1,1.75,,kunjungan pertama (cache dingin)
+browser,delivery,1,2.0,,kunjungan pertama (cache dingin)
+browser,detail_cabang,1,1.22,,kunjungan pertama (cache dingin)
+browser,ringkasan,2,2.47,,cache hangat
+browser,penjualan,2,1.85,,cache hangat
+browser,dapur,2,2.07,,cache hangat
+browser,meja,2,1.52,,cache hangat
+browser,inventaris,2,1.09,,cache hangat
+browser,profit,2,1.52,,cache hangat
+browser,delivery,2,1.75,,cache hangat
+browser,detail_cabang,2,1.22,,cache hangat
+browser,ringkasan,3,2.4,,cache hangat
+browser,penjualan,3,1.68,,cache hangat
+browser,dapur,3,1.96,,cache hangat
+browser,meja,3,1.48,,cache hangat
+browser,inventaris,3,1.17,,cache hangat
+browser,profit,3,1.55,,cache hangat
+browser,delivery,3,1.61,,cache hangat
+browser,detail_cabang,3,1.09,,cache hangat

@@ -1,0 +1,79 @@
+urutan,tag,text,outline,visible
+1,A,Skip to main content,"solid 3px rgb(47, 111, 222)",True
+2,BUTTON,keyboard_double_arrow_left,"solid 3px rgb(47, 111, 222)",True
+3,A,"space_dashboard
+
+Ringkasan","solid 3px rgb(91, 227, 125)",True
+4,A,"trending_up
+
+Penjualan","solid 3px rgb(91, 227, 125)",True
+5,A,"skillet
+
+Pesanan & Dapur","solid 3px rgb(91, 227, 125)",True
+6,A,"table_restaurant
+
+Meja","solid 3px rgb(91, 227, 125)",True
+7,A,"inventory_2
+
+Inventaris","solid 3px rgb(91, 227, 125)",True
+8,A,"payments
+
+Food Cost & Profit","solid 3px rgb(91, 227, 125)",True
+9,A,"moped
+
+Delivery & Kanal Online","solid 3px rgb(91, 227, 125)",True
+10,A,"storefront
+
+Detail Cabang","solid 3px rgb(91, 227, 125)",True
+11,BUTTON,Main menu,"solid 3px rgb(47, 111, 222)",True
+12,MAIN,"Lewati ke konten
+
+Ringkasan
+
+Kinerja lima cabang B","solid 3px rgb(47, 111, 222)",True
+13,A,Lewati ke konten,"solid 3px rgb(47, 111, 222)",True
+14,A,Link to heading,"solid 3px rgb(47, 111, 222)",True
+15,BUTTON,⬇ Unduh data (CSV),"solid 3px rgb(47, 111, 222)",True
+16,BUTTON,Help for Periode,"solid 3px rgb(47, 111, 222)",True
+17,SPAN,06,"solid 3px rgb(47, 111, 222)",True
+18,SPAN,10,"solid 3px rgb(47, 111, 222)",True
+19,SPAN,2026,"solid 3px rgb(47, 111, 222)",True
+20,SPAN,09,"solid 3px rgb(47, 111, 222)",True
+21,SPAN,11,"solid 3px rgb(47, 111, 222)",True
+22,SPAN,2026,"solid 3px rgb(47, 111, 222)",True
+23,BUTTON,Choose date range,"solid 3px rgb(47, 111, 222)",True
+24,SPAN,Pekanbaru Mall,"solid 3px rgb(47, 111, 222)",True
+25,INPUT,Cabang,"solid 3px rgb(47, 111, 222)",True
+26,BUTTON,Clear all,"solid 3px rgb(47, 111, 222)",True
+27,SPAN,Burger,"solid 3px rgb(47, 111, 222)",True
+28,INPUT,Kategori menu,"solid 3px rgb(47, 111, 222)",True
+29,BUTTON,Clear all,"solid 3px rgb(47, 111, 222)",True
+30,SPAN,Kasir,"solid 3px rgb(47, 111, 222)",True
+31,INPUT,Kanal,"solid 3px rgb(47, 111, 222)",True
+32,BUTTON,Clear all,"solid 3px rgb(47, 111, 222)",True
+33,BUTTON,Reset,"solid 3px rgb(47, 111, 222)",True
+34,DIV,"Pendapatan bersih / hari
+LAGGING
+129,0jt
+✕ Belum
+t","solid 3px rgb(47, 111, 222)",True
+35,DIV,"Pesanan terlambat
+LEADING
+9,1%
+✕ Belum
+target ≤ 8%","solid 3px rgb(47, 111, 222)",True
+36,DIV,"Margin kotor
+LAGGING
+55,1%
+✕ Belum
+target ≥ 60%
+▼ ","solid 3px rgb(47, 111, 222)",True
+37,DIV,"Okupansi meja
+LAGGING
+25,0%
+✕ Belum
+target ≥ 30%
+▼","solid 3px rgb(47, 111, 222)",True
+38,A,Link to heading,"solid 3px rgb(47, 111, 222)",True
+39,BUTTON,Download plot as a PNG,"solid 3px rgb(47, 111, 222)",True
+40,BUTTON,Zoom,"solid 3px rgb(47, 111, 222)",True

@@ -1,0 +1,32 @@
+menu_id,menu_name,category,price,station,is_premium,food_cost,prep_base_min
+B01,Classic Ford Burger,burger,45000,Assembly,0,17000.0,3.0
+B02,Double Smash Cheese,Burger,62000,Assembly,0,25600.0,3.0
+B03,BBQ Ranch Burger,Burger,55000,Assembly,0,"16.800,00",3.0
+B04,Spicy Jalapeno Burger,Burger,52000,Assembly,0,16700.0,3.0
+B05,Crispy Chicken Burger,Burger,48000,Assembly,0,16300.0,3.0
+B06,Mushroom Swiss Burger,Burger,58000,Assembly,0,19700.0,3.0
+B07,Wagyu Smash Royale,Burger,98000,Assembly,1,"76.600,00",3.0
+B08,Truffle Brie Double,Burger,92000,Assembly,1,76700.0,3.0
+B09,Black Angus Gruyere,Burger,88000,Assembly,1,67900.0,3.0
+S01,Sirloin Steak 200g,STEAK,115000,Grill,0,56600.0,9.0
+S02,Ribeye Steak 250g,Steak,165000,Grill,0,95600.0,9.0
+S03,Grilled Chicken Steak,Steak,68000,Grill,0,25400.0,9.0
+W01,Buffalo Wings 6 pcs,Chicken Wings,49000,Fryer,0,17900.0,6.0
+W02,Honey Garlic Wings 6 pcs,Chicken Wings,49000,Fryer,0,"17.900,00",6.0
+W03,Gochujang Wings 6 pcs,Chicken Wings,52000,Fryer,0,17900.0,6.0
+F01,Classic Fries,fries & sides,25000,Fryer,0,8000.0,6.0
+F02,Cheese Fries,Fries & Sides,35000,Fryer,0,11600.0,6.0
+F03,Onion Rings,Fries & Sides,30000,Fryer,0,8900.0,6.0
+F04,Coleslaw,Fries & Sides,18000,Assembly,0,5800.0,3.0
+K01,Vanilla Shake,Milkshake,35000,Beverage,0,11400.0,3.0
+K02,Chocolate Shake,Milkshake,37000,Beverage,0,"11.400,00",3.0
+K03,Strawberry Shake,Milkshake,37000,Beverage,0,11400.0,3.0
+K04,Cookies Cream Shake,Milkshake,39000,Beverage,0,11900.0,3.0
+C01,Americano,Kopi,25000,Beverage,0,7800.0,3.0
+C02,Kopi Susu Gula Aren,Kopi,28000,Beverage,0,10500.0,3.0
+C03,Cappuccino,Kopi,32000,Beverage,0,10700.0,3.0
+C04,Iced Lemon Tea,Kopi,20000,Beverage,0,3700.0,3.0
+D01,Brownie a la Mode,Dessert,38000,Dessert,0,"8.900,00",4.0
+D02,New York Cheesecake,Dessert,42000,Dessert,0,9200.0,4.0
+D03,Apple Pie,Dessert,32000,Dessert,0,10200.0,4.0
+D04,Choco Lava Cake,Dessert,40000,Dessert,0,13000.0,4.0

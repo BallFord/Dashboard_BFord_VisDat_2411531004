@@ -1,0 +1,95 @@
+staff_id,branch_id,staff_name,role,station,shift,hourly_wage,join_date
+STF001,PKU-MAL,Hendra Simanjuntak,Grill Cook,Grill,Pagi,21100.0,2023-06-01
+STF002,PKU-MAL,Ilham Wijaya,Grill Cook,Grill,Pagi,22600.0,2024-03-29
+STF003,PKU-MAL,Kevin Hutapea,Grill Cook,Grill,Pagi,21700.0,2023-10-13
+STF004,PKU-MAL,Gilang Tarigan,Grill Cook,Grill,Sore,22000.0,2023-10-21
+STF005,PKU-MAL,Nanda Simanjuntak,Fryer Cook,Fryer,Sore,20700.0,2023-11-03
+STF006,PKU-MAL,Nadia Harahap,Fryer Cook,Fryer,Sore,,2024-04-02
+STF007,PKU-MAL,Yoga Ginting,Assembler,Assembly,Sore,18800.0,2024-01-26
+STF008,PKU-MAL,Rina Hutapea,Assembler,Assembly,Sore,20400.0,2023-10-24
+STF009,PKU-MAL,Mega Sembiring,kasir,Beverage,Sore,19700.0,2024-03-04
+STF010,PKU-MAL,Rafi Hutapea,Barista,Beverage,Pagi,20100.0,2023-03-20
+STF011,PKU-MAL,Intan Harahap,Pastry,Dessert,Pagi,21400.0,2023-12-18
+STF012,PKU-MAL,Fitri Kurniawan,Kasir,Front,Sore,17800.0,2024-05-30
+STF013,PKU-MAL,Dimas Setiawan,Kasir,Front,Sore,18900.0,2023-07-14
+STF014,PKU-MAL,Citra Purba,Kasir,Front,Sore,18800.0,2024-04-30
+STF015,PKU-MAL,Rizky Wijaya,Kasir,Front,Pagi,18300.0,2023-11-21
+STF016,PKU-MAL,Siti Nasution,Pelayan,Front,Pagi,18400.0,2024-06-30
+STF017,PKU-MAL,Andre Nasution,Pelayan,Front,Sore,17200.0,2023-09-04
+STF018,PKU-MAL,Andre Ginting,Pelayan,Front,Sore,17500.0,2024-06-08
+STF019,PKU-MAL,Ayu Pratama,Pelayan,Front,Pagi,19000.0,2023-07-07
+STF020,PKU-MAL,Maya Ginting,Supervisor,Manajemen,Sore,32800.0,2024-03-16
+STF021,PKU-PNM,Teguh Simanjuntak,Grill Cook,Grill,Pagi,22100.0,2025-10-05
+STF022,PKU-PNM,Sari Wijaya,Grill Cook,Grill,Sore,21800.0,2025-03-09
+STF023,PKU-PNM,Fitri Siregar,Grill Cook,Grill,Sore,20400.0,2024-12-25
+STF024,PKU-PNM,Lina Setiawan,Fryer Cook,Fryer,Pagi,18700.0,2025-12-15
+STF025,PKU-PNM,Gilang Wijaya,Fryer Cook,Fryer,Pagi,19900.0,2024-08-23
+STF026,PKU-PNM,Tasya Sembiring,Assembler,Assembly,Pagi,20200.0,2025-11-19
+STF027,PKU-PNM,Wulan Hutapea,Assembler,Assembly,Pagi,19200.0,2024-11-09
+STF028,PKU-PNM,Rizky Wijaya,Barista,Beverage,Pagi,,2025-07-20
+STF029,PKU-PNM,Sari Rahman,Barista,Beverage,Sore,19800.0,2024-10-17
+STF030,PKU-PNM,Arif Simanjuntak,Pastry,Dessert,Sore,19100.0,2025-05-11
+STF031,PKU-PNM,Reza Lubis,Kasir,Front,Pagi,18100.0,2025-12-26
+STF032,PKU-PNM,Putri Nasution,Kasir,Front,Sore,18200.0,2024-10-21
+STF033,PKU-PNM,Rizky Tarigan,Kasir,Front,Pagi,18100.0,2025-04-20
+STF034,PKU-PNM,Fitri Wijaya,Pelayan,Front,Sore,18000.0,2025-12-15
+STF035,PKU-PNM,Tasya Pratama,Pelayan,Front,Sore,18400.0,2025-01-08
+STF036,PKU-PNM,Dewi Purba,Pelayan,Front,Sore,19200.0,2025-05-04
+STF037,PKU-PNM,Rina Rahman,Pelayan,Front,Pagi,19000.0,2025-10-29
+STF038,PKU-PNM,Kevin Pratama,Supervisor,Manajemen,Pagi,32700.0,2025-10-28
+STF039,MDN-CBD,Dimas Purba,Grill Cook,Grill,Pagi,20500.0,2024-03-02
+STF040,MDN-CBD,Kevin Rahman,Grill Cook,Grill,Pagi,20000.0,2023-02-01
+STF041,MDN-CBD,Rizky Situmorang,Grill Cook,Grill,Pagi,,2023-03-13
+STF042,MDN-CBD,Tasya Setiawan,Fryer Cook,Fryer,Pagi,19500.0,2023-03-08
+STF043,MDN-CBD,Rafi Pratama,Fryer Cook,Fryer,Pagi,18600.0,2023-07-25
+STF044,MDN-CBD,Lestari Pratama,Assembler,Assembly,Pagi,18900.0,2023-12-28
+STF045,MDN-CBD,Fitri Sembiring,Assembler,Assembly,Pagi,20400.0,2023-07-06
+STF046,MDN-CBD,Nadia Rahman,Barista,Beverage,Pagi,20300.0,2024-01-22
+STF047,MDN-CBD,Rafi Harahap,Barista,Beverage,Pagi,18100.0,2024-03-03
+STF048,MDN-CBD,Reza Rahman,Pastry,Dessert,Sore,21200.0,2022-11-08
+STF049,MDN-CBD,Rina Kurniawan,grill cook,Front,Sore,,2023-03-09
+STF050,MDN-CBD,Fajar Tarigan,Kasir,Front,Pagi,18700.0,2023-07-08
+STF051,MDN-CBD,Maya Situmorang,Kasir,Front,Sore,19900.0,2024-02-03
+STF052,MDN-CBD,Rina Tarigan,Pelayan,Front,Pagi,18500.0,2022-11-29
+STF053,MDN-CBD,Intan Lubis,Pelayan,Front,Pagi,19000.0,2022-11-23
+STF054,MDN-CBD,Dimas Tarigan,Pelayan ,Front,Pagi,18200.0,2023-03-28
+STF055,MDN-CBD,Dewi Sembiring,Pelayan,Front,Sore,18400.0,2023-07-19
+STF056,MDN-CBD,Siti Situmorang,Supervisor,Manajemen,Pagi,30600.0,2023-11-22
+STF057,MDN-RRD,Wulan Situmorang,Grill Cook,Grill,Pagi,22100.0,2025-03-12
+STF058,MDN-RRD,Maya Pratama,Grill Cook,Grill,Sore,22300.0,2025-11-26
+STF059,MDN-RRD,Citra Pratama,Grill Cook,Grill,Sore,22100.0,2026-01-16
+STF060,MDN-RRD,Bima Siregar,Grill Cook,Grill,Sore,22000.0,2026-01-29
+STF061,MDN-RRD,Reza Situmorang,Fryer Cook,Fryer,Sore,20700.0,2026-04-15
+STF062,MDN-RRD,Teguh Purba,Fryer Cook,Fryer,Pagi,20600.0,2025-06-30
+STF063,MDN-RRD,Ilham Hidayat,Assembler,Assembly,Pagi,18400.0,2025-07-07
+STF064,MDN-RRD,Lestari Pratama,Assembler,Assembly,Pagi,18300.0,2025-08-29
+STF065,MDN-RRD,Agus Ginting,Barista,Beverage,Sore,20000.0,2025-04-26
+STF066,MDN-RRD,Bayu Lubis,Barista,Beverage,Pagi,18100.0,2026-03-25
+STF067,MDN-RRD,Rizky Pratama,BARISTA,Dessert,Pagi,,2025-06-23
+STF068,MDN-RRD,Hendra Wijaya,Kasir,Front,Pagi,17900.0,2025-08-11
+STF069,MDN-RRD,Dodi Simanjuntak,Kasir,Front,Pagi,18300.0,2025-07-26
+STF070,MDN-RRD,Nadia Simanjuntak,Kasir,Front,Sore,19400.0,2025-10-22
+STF071,MDN-RRD,Bima Simanjuntak,Kasir,Front,Sore,18700.0,2025-05-28
+STF072,MDN-RRD,Dodi Lubis,Pelayan,Front,Pagi,17600.0,2025-06-12
+STF073,MDN-RRD,Agus Hutapea,Pelayan,Front,Sore,17200.0,2025-11-17
+STF074,MDN-RRD,Hendra Siregar,Pelayan,Front,Pagi,17300.0,2025-08-10
+STF075,MDN-RRD,Fajar Ginting,Pelayan,Front,Pagi,17200.0,2025-12-28
+STF076,MDN-RRD,Lina Kurniawan,Supervisor,Manajemen,Pagi,31300.0,2025-06-20
+STF077,BTM-HBR,Gilang Setiawan,Grill Cook,Grill,Sore,20700.0,2025-08-17
+STF078,BTM-HBR,Reza Simanjuntak,Grill Cook,Grill,Pagi,22400.0,2026-03-06
+STF079,BTM-HBR,Bayu Siregar,Grill Cook,Grill,Sore,21600.0,2025-09-29
+STF080,BTM-HBR,Rina Wijaya,Fryer Cook,Fryer,Pagi,20900.0,2026-09-25
+STF081,BTM-HBR,Yoga Wijaya,Fryer Cook,Fryer,Sore,20800.0,2025-11-29
+STF082,BTM-HBR,Reza Sembiring,Assembler,Assembly,Sore,20300.0,2026-10-28
+STF083,BTM-HBR,Bima Hidayat,Assembler,Assembly,Sore,19100.0,2025-09-27
+STF084,BTM-HBR,Rafi Lubis,Barista,Beverage,Sore,18500.0,2026-09-28
+STF085,BTM-HBR,Siti Situmorang,Barista,Beverage,Pagi,20000.0,2025-12-12
+STF086,BTM-HBR,Dimas Harahap,Pastry,Dessert,Sore,19900.0,2026-08-29
+STF087,BTM-HBR,Fitri Siregar,Kasir,Front,Pagi,18600.0,2026-11-01
+STF088,BTM-HBR,Fitri Pratama,Kasir,Front,Sore,17600.0,2025-12-02
+STF089,BTM-HBR,Dewi Siregar,Kasir,Front,Sore,18100.0,2025-08-20
+STF090,BTM-HBR,Nanda Siregar,Pelayan,Front,Pagi,17400.0,2025-09-25
+STF091,BTM-HBR,Agus Hutapea,Pelayan,Front,Sore,17600.0,2026-07-03
+STF092,BTM-HBR,Intan Ginting,Pelayan,Front,Sore,17300.0,2026-06-24
+STF093,BTM-HBR,Lina Pratama,Pelayan,Front,Pagi,19200.0,2026-10-03
+STF094,BTM-HBR,Bayu Setiawan,Supervisor,Manajemen,Sore,33600.0,2026-02-25

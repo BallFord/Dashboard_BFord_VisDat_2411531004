@@ -1,0 +1,9 @@
+No,Halaman,Temuan,Prioritas,Usulan perubahan
+1,Ringkasan,"Kartu KPI hitam menonjol, tetapi angka Burger terjual juga sangat dominan.",Sedang,Pertahankan fokus KPI pendapatan; kurangi dominasi angka sekunder bila diperlukan.
+2,Penjualan,Label pada Pareto menu terlihat kecil dan padat.,Sedang,Perbesar label atau tampilkan menu utama terlebih dahulu.
+3,Pesanan & Dapur,Grafik menunjukkan Fryer sebagai penyebab utama pada beban online tinggi (56% pada kondisi yang dijelaskan).,Rendah,Pertahankan legenda dan bacaan grafik untuk membantu interpretasi.
+4,Meja,"Garis lima cabang dibedakan warna, tetapi beberapa garis berdekatan.",Sedang,Tambahkan pilihan sorot cabang atau pola garis berbeda.
+5,Inventaris,"Waste tertinggi terlihat pada selada romaine (13,2%); batas 8% ditandai garis.",Rendah,Pertahankan garis batas dan label nilai yang jelas.
+6,Food Cost & Profit,"Tiga menu di bawah margin 25% terlihat: Truffle Brie Double, Wagyu Smash Royale, Black Angus Gruyere.",Rendah,Pertahankan label langsung dan penanda batas margin.
+7,Delivery & Kanal Online,Peta zona delivery kosong pada screenshot; hanya legenda terlihat.,Tinggi,Periksa pemuatan peta dan sediakan pesan gagal muat atau tabel zona alternatif.
+8,Detail Cabang,Peta zona delivery kosong; ruang kosong besar di bawah heatmap. Detail Batam Harbour tidak terlihat.,Tinggi,Periksa render peta dan rapikan tinggi kartu; verifikasi detail Batam Harbour langsung.
